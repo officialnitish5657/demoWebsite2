@@ -1,0 +1,98 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    transition: background-color 0.3s ease, backdrop-filter 0.3s ease;
+}
+
+.scrolled {
+    background-color: rgba(10, 10, 10, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.dot {
+    color: var(--primary);
+}
+
+.desktopNav {
+    display: none;
+    gap: 2rem;
+}
+
+.navLink {
+    position: relative;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--muted);
+    transition: color 0.2s ease;
+}
+
+.navLink:hover,
+.active {
+    color: var(--foreground);
+}
+
+.underline {
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--primary);
+    border-radius: 2px;
+}
+
+.menuBtn {
+    display: block;
+    color: var(--foreground);
+}
+
+.mobileNav {
+    overflow: hidden;
+    background-color: var(--background);
+    border-bottom: 1px solid var(--border);
+}
+
+.mobileLinks {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 0;
+    gap: 1rem;
+}
+
+.mobileLink {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--muted);
+    padding: 0.5rem 0;
+}
+
+.activeMobile {
+    color: var(--primary);
+}
+
+@media (min-width: 768px) {
+    .desktopNav {
+        display: flex;
+    }
+
+    .menuBtn {
+        display: none;
+    }
+}
